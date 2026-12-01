@@ -1,6 +1,6 @@
 # New Grad Nursing Jobs 2027 (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new nurse residency and RN jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new nurse residency and RN jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 375 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -542,4 +542,4 @@
 | **University of Kansas School of Medicine** | Undergraduate Nurse Faculty - School of Nursing | United States | [Apply](https://kumc.wd5.myworkdayjobs.com/kumc-jobs/job/Kansas-City-Metro-Area/Undergraduate-Nurse-Faculty---School-of-Nursing_JR010757) | Nov 17 |
 
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new nurse residency and RN jobs every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new nurse residency and RN jobs by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
